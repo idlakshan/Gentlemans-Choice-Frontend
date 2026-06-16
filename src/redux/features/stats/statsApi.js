@@ -17,7 +17,7 @@ const statsApi=createApi({
             providesTags:["Stats"],
         }),
         getAdminStats:builder.query({
-            query:(email)=>({
+            query:()=>({
                 url:`/admin-stats`,
                 method:"GET"
             }),
